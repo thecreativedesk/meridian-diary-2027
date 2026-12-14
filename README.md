@@ -1,51 +1,73 @@
-# meridian-diary-2027
-
 <div align="center">
 
 # MERIDIAN
-### Luxury Men's Diary & Weekly Planner 2027
+### Luxury Diary & Organiser · 2027
 
-*Plan with purpose. Live with intent.*
+*Plan beautifully. Organise confidently. Make 2027 count.*
 
-<img src="assets/meridian-01-cover-600x600.png" width="420" alt="Meridian Luxury Men's Diary 2027 cover with wire-o binding">
+<img src="assets/meridian-01-cover-600x600.png" width="420" alt="Meridian Diary 2027 luxury diary cover">
 
-**[Get it on Gumroad →](https://creativedesk26.gumroad.com/l/ehwoq)**
+**[PURCHASE YOUR COPY ON GUMROAD →](https://creativedesk26.gumroad.com/l/enwoq)**
 
 </div>
 
 ---
 
-A 196-page A4 luxury diary for men who love organisation, productivity and personal development. Midnight navy, slate blue and warm ivory, with refined burgundy accents. It is instant-download, print-ready, and designed for wire-o binding.
+## A more considered way to plan
 
-## Inside
+**Meridian Diary 2027** is a premium organisational diary created to bring clarity to your year. Thoughtful planning pages make it easy to balance your weekly priorities, daily plans, personal goals and business records in one elegant place.
 
-| | |
-|---|---|
-| **53 weekly spreads** | Quote, goals, Monday–Sunday habit tracker, 7-day plan, to-do list, things to buy |
-| **12 monthly planners** | Calendar, goals, priorities, 31-day habit tracker, review, finance snapshot |
-| **Year ahead** | Year at a glance, yearly overview, important dates, birthdays, annual goals, vision |
-| **20 daily pages** | Hourly schedule, top three, to-do, gratitude, water |
-| **Records** | Notes, brain dump, contacts, password tracker, year-end reflection |
+## Inside the diary
 
-<p align="center">
-  <img src="assets/meridian-02-weekly-spreads-600x600.png" width="30%">
-  <img src="assets/meridian-03-monthly-planners-600x600.png" width="30%">
-  <img src="assets/meridian-04-goals-and-vision-600x600.png" width="30%">
-</p>
-<p align="center">
-  <img src="assets/meridian-05-daily-planning-600x600.png" width="30%">
-  <img src="assets/meridian-06-everything-inside-600x600.png" width="30%">
-</p>
+- **53 weekly spreads** to map out priorities and plans
+- **12 monthly planners** to see the year at a glance
+- **Daily planning** to keep each day focused
+- **Goals and vision** pages to set meaningful direction
+- **Business records** to keep essential information organised
+- **Contacts and password tracker** for handy reference
+- **Year-end reflection** to look back on the year
 
-## Details
+## A closer look
 
-- A4 portrait, vector PDF that stays sharp at any size
-- Page count is a multiple of 4, with spreads aligned for wire-o, comb or perfect binding
-- Clickable contents and PDF bookmarks, so it also works on a tablet
-- White paper with ivory panels, so it prints without heavy ink coverage
+### The cover
+<p align="center"><img src="assets/meridian-01-cover-600x600.png" width="600" alt="Meridian Diary 2027 cover preview"></p>
 
-## Get it
+### Weekly spreads
+<p align="center"><img src="assets/meridian-02-weekly-spreads-600x600.png" width="600" alt="Preview of the diary's weekly planning spreads"></p>
 
-**[creativedesk26.gumroad.com/l/ehwoq](https://creativedesk26.gumroad.com/l/ehwoq)**
+### Monthly planners
+<p align="center"><img src="assets/meridian-03-monthly-planners-600x600.png" width="600" alt="Preview of the diary's monthly planner pages"></p>
 
-Made by **The Creative Desk**. For personal use only. Please do not resell or redistribute.
+### Goals and vision
+<p align="center"><img src="assets/meridian-04-goals-and-vision-600x600.png" width="600" alt="Preview of the goals and vision pages"></p>
+
+### Daily planning
+<p align="center"><img src="assets/meridian-05-daily-planning-600x600.png" width="600" alt="Preview of the daily planning pages"></p>
+
+### Everything inside
+<p align="center"><img src="assets/meridian-06-everything-inside-600x600.png" width="600" alt="Overview of the contents of Meridian Diary 2027"></p>
+
+## Product specifications
+
+- **Format:** A4 portrait
+- **File:** High-quality PDF
+- **Printing:** Print-friendly design
+- **Binding:** Compatible with wire-o, comb and perfect binding
+- **Digital use:** Tablet-friendly, with clickable contents and PDF bookmarks
+
+## PURCHASE YOUR COPY
+
+Bring a little more intention to your year with Meridian Diary 2027.
+
+**[Get the full diary on Gumroad →](https://creativedesk26.gumroad.com/l/enwoq)**
+
+> **Please note:** This public repository is a product showcase only. It contains promotional images and previews, not the diary PDF or downloadable diary pages. The full product is available through [Gumroad](https://creativedesk26.gumroad.com/l/enwoq).
+
+---
+
+<div align="center">
+
+**Designed by The Creative Desk.**  
+*Plan beautifully. Organise confidently. Make 2027 count.*
+
+</div>
